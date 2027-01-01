@@ -30,13 +30,15 @@ export const experience: ExperienceItem[] = [
     start: "Mar 2024",
     end: "Nov 2026",
     highlights: [
+      "Designed and built an AI support agent that looks up live data and fixes known issues for internal teams, **significantly reducing support tickets**.",
+      "Made the agent production-ready with intent-based routing, guardrails, rate limits, session management, conversation history and observability, using Python, Strands Agents and Gemini.",
       "Played a key role in moving the webhook platform from a Java monolith to Go microservices with Kafka, helping scale it **100×** to a peak of about **100 million webhooks a day**.",
       "Designed a retry framework with exponential backoff (up to 10 retries), reaching **99.9% delivery reliability** for business-critical webhooks.",
       "Cut average webhook latency **by 50%** under high load using Kafka pre- and post-processing pipelines.",
       "Built core modules of the External Platform Integration service, helping onboard **15+ enterprise shippers**, including TikTok, Lazada and Shopee, and contributing to a **10% rise in B2B order volume**.",
       "Helped shape the design of the Webhook History service, which provides daily SLA reports and alerts and cut manual debugging time **by 70%**."
     ],
-    stack: ["Go", "Java", "Kafka", "Microservices"]
+    stack: ["Go", "Java", "Kafka", "Microservices", "Python", "Strands Agents", "Gemini"]
   },
   {
     company: "Urban Ladder (Reliance Retail)",
