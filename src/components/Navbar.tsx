@@ -1,71 +1,91 @@
-import { NAV_ITEMS, type SectionId } from "../lib/sections";
-import { Container } from "./Container";
+import { useEffect, useState } from "react";
+import { NAV_ITEMS } from "../lib/sections";
+import { profile } from "../content/profile";
 
-import { useState } from "react";
+function useCurrentSection() {
+  const [current, setCurrent] = useState<string>("home");
+
+  useEffect(() => {
+    function update() {
+      const sections = [...document.querySelectorAll<HTMLElement>("section[id]")];
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      // The last section can be too short to reach the top, so the page end counts as reaching it.
+      const found = atBottom
+        ? sections[sections.length - 1]
+        : sections.filter((el) => el.getBoundingClientRect().top <= window.innerHeight * 0.3).pop();
+      setCurrent(found?.id ?? "home");
+    }
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  return current;
+}
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-
-  function jumpTo(id: SectionId) {
-    setOpen(false);
-    const el = document.getElementById(id);
-    el?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
+  const current = useCurrentSection();
 
   return (
-    <div className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur">
-      <Container>
-        <nav className="flex h-16 items-center justify-between">
-          <button
-            className="rounded-lg px-2 py-1 text-sm font-semibold text-slate-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-400/60 dark:text-white dark:hover:bg-white/10"
-            onClick={() => jumpTo("home")}
-          >
-            Arpan Layek
-          </button>
+    <header className="sticky top-0 z-50 border-b border-line bg-ground">
+      <div className="mx-auto flex h-[4.5rem] w-[88%] items-center justify-between md:w-4/5">
+        <a href="#home" className="text-lg font-bold tracking-tight" onClick={() => setOpen(false)}>
+          {profile.name}
+        </a>
 
-          <div className="hidden items-center gap-6 md:flex">
-            {NAV_ITEMS.map((item) => (
-              <button
+        <nav aria-label="Sections" className="hidden items-center gap-7 lg:flex">
+          {NAV_ITEMS.map((item) => {
+            const active = current === item.id;
+            return (
+              <a
                 key={item.id}
-                className="text-sm text-slate-200 hover:text-white cursor-pointer"
-                onClick={() => jumpTo(item.id)}
+                href={`#${item.id}`}
+                aria-current={active ? "location" : undefined}
+                className={active ? "text-clay" : "text-soft hover:text-ink"}
               >
                 {item.label}
-              </button>
-            ))}
-          </div>
-
-          <div className="flex items-center gap-2 md:hidden">
-            <button
-              className="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-200 hover:bg-white/10"
-              onClick={() => setOpen((v) => !v)}
-              aria-expanded={open}
-              aria-controls="mobile-nav"
-            >
-              Menu
-            </button>
-          </div>
+              </a>
+            );
+          })}
+          <a
+            href={profile.resumePath}
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-md border border-clay px-4 py-2 font-medium text-clay hover:bg-clay hover:text-ground"
+          >
+            Resume
+          </a>
         </nav>
-      </Container>
+
+        <button
+          className="-mr-2 cursor-pointer px-2 py-2 text-soft hover:text-ink lg:hidden"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          aria-controls="mobile-nav"
+        >
+          {open ? "Close" : "Menu"}
+        </button>
+      </div>
 
       {open ? (
-        <div id="mobile-nav" className="border-t border-slate-200 bg-white md:hidden dark:border-white/10 dark:bg-slate-950/90">
-          <Container>
-            <div className="flex flex-col gap-2 py-4">
-              {NAV_ITEMS.map((item) => (
-                <button
-                  key={item.id}
-                  className="rounded-lg px-3 py-2 text-left text-sm text-slate-200 hover:bg-white/10 hover:text-white"
-                  onClick={() => jumpTo(item.id)}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
-          </Container>
-        </div>
+        <nav id="mobile-nav" aria-label="Sections" className="border-t border-line lg:hidden">
+          <div className="mx-auto flex w-[88%] flex-col py-3 md:w-4/5">
+            {NAV_ITEMS.map((item) => (
+              <a key={item.id} href={`#${item.id}`} onClick={() => setOpen(false)} className="py-3 text-soft hover:text-ink">
+                {item.label}
+              </a>
+            ))}
+            <a href={profile.resumePath} target="_blank" rel="noreferrer" className="py-3 font-medium text-clay">
+              Resume
+            </a>
+          </div>
+        </nav>
       ) : null}
-    </div>
+    </header>
   );
 }
-

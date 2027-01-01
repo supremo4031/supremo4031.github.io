@@ -1,15 +1,10 @@
-export function SectionHeader({
-  title,
-  subtitle
-}: {
-  title: string;
-  subtitle?: string;
-}) {
+import type { ReactNode } from "react";
+
+export function SectionHeader({ title, subtitle }: { title: string; subtitle?: ReactNode }) {
   return (
-    <div className="mb-8">
-      <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{title}</h2>
-      {subtitle ? <p className="mt-2 max-w-2xl text-sm text-slate-300">{subtitle}</p> : null}
+    <div className="mb-10">
+      <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>
+      {subtitle ? <p className="mt-3 max-w-[60ch] text-lg text-soft">{subtitle}</p> : null}
     </div>
   );
 }
-

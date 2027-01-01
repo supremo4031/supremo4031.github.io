@@ -1,24 +1,12 @@
-export type SectionId =
-  | "home"
-  | "about"
-  | "skills"
-  | "competitive"
-  | "experience"
-  | "projects"
-  | "education"
-  | "resume"
-  | "contact";
+export type SectionId = "home" | "about" | "experience" | "skills" | "competitive" | "education" | "contact";
 
 export type NavItem = { id: SectionId; label: string };
 
 export const NAV_ITEMS: NavItem[] = [
-  { id: "home", label: "Home" },
   { id: "about", label: "About" },
+  { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "competitive", label: "Competitive" },
-  { id: "experience", label: "Experience" },
   { id: "education", label: "Education" },
-  { id: "resume", label: "Resume" },
   { id: "contact", label: "Contact" }
 ];
-

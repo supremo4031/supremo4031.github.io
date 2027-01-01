@@ -1,32 +1,34 @@
-export type CompetitiveProfile = {
-  platform: string;
-  handle: string;
-  url: string;
-  maxRating?: number;
-  rankLabel?: string;
+export type Achievement = {
+  title: string;
+  result: string;
+  detail: string;
+  url?: string;
 };
 
-export const competitiveProfiles: CompetitiveProfile[] = [
+export const handle = "supremo_30";
+
+export const achievements: Achievement[] = [
   {
-    platform: "Codeforces",
-    handle: "supremo_30",
-    url: "https://codeforces.com/profile/supremo_30",
-    maxRating: 1648,
-    rankLabel: "Expert"
+    title: "Codeforces",
+    result: "Expert",
+    detail: "Max rating 1648",
+    url: "https://codeforces.com/profile/supremo_30"
   },
   {
-    platform: "LeetCode",
-    handle: "supremo_30",
-    url: "https://leetcode.com/u/supremo_30/",
-    maxRating: undefined,
-    rankLabel: "640+ Problems"
+    title: "CodeChef",
+    result: "4 Star",
+    detail: "Max rating 1945, and global rank 64 of 19k+ in the September Challenge 2020",
+    url: "https://www.codechef.com/users/supremo_30"
   },
   {
-    platform: "CodeChef",
-    handle: "supremo_30",
-    url: "https://www.codechef.com/users/supremo_30",
-    maxRating: 1945,
-    rankLabel: "4 Star · Global rank 64 of 19k+ (Sept Challenge 2020)"
+    title: "LeetCode",
+    result: "640+ solved",
+    detail: "Algorithm and data structure problems",
+    url: "https://leetcode.com/u/supremo_30/"
+  },
+  {
+    title: "HackWithInfy 2021",
+    result: "Finalist",
+    detail: "Placed in the top 100"
   }
 ];
-
