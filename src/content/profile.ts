@@ -36,8 +36,8 @@ export const profile: Profile = {
   socials: [
     { label: "Email", href: "mailto:layekarpan30@gmail.com" },
     { label: "GitHub", href: "https://github.com/supremo4031" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/arpan-layek-155003192/" }
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/arpan-layek/" }
   ],
-  resumePath: "https://drive.google.com/file/d/1gwd5xV7OqMLBPgq7RyIRWIhgNWEAcEwS/view?usp=sharing"
+  resumePath: "https://drive.google.com/file/d/1IFsJ_nv6bQnEoiTA-FkVav1NncbTQw1k/view?usp=sharing"
 };
 
