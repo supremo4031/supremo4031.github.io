@@ -10,30 +10,53 @@ export type ExperienceItem = {
 export const experience: ExperienceItem[] = [
   {
     company: "Ninja Van",
-    role: "Software Engineer 2",
-    location: "Hyderabad, India",
-    start: "2024",
+    role: "Senior Software Engineer 1",
+    location: "Remote",
+    start: "Nov 2026",
     end: "Present",
     highlights: [
-      "Architected migration of webhook infrastructure from Java monolith to Go-based microservices, implementing Kafka-driven event streaming and improving system scalability by 100× utilizing concurrent goroutines.",
-      "Designed a robust retry framework with exponential backoff (up to 10 retries), achieving 99.9% delivery reliability and near-zero data loss for mission-critical webhook transmissions.",
-      "Built several core modules for External Platform Integration service, onboarding 15+ enterprise shippers (TikTok, Lazada, Shopee) by normalizing payloads and handling authentication, contributing to a 10% increase in B2B order volume.",
-      "Developed the Webhook History service with automated daily SLA reports and GChat alerts, reducing manual debugging time by 70% and enhancing incident visibility.",
-      "Optimized throughput using Kafka pre/post-processing pipelines, reducing average webhook latency by 50% under high load conditions.",
-      "Lead sprint planning and daily standups for the backend team, while mentoring junior engineers on code reviews and system design patterns, directly improving team velocity and code quality."
+      "Senior backend engineer on the Mile0 team, which owns orders, shippers, pricing, billing, webhooks and external platform integrations.",
+      "Lead sprint planning and daily standups, and drive engineering standards through code reviews and system design discussions.",
+      "Use Cursor and Claude Code to speed up feature delivery and root-cause debugging."
     ]
   },
   {
-    company: "Urban Ladder",
-    role: "Software Engineer",
-    location: "Bangalore, India",
-    start: "2022",
-    end: "2024",
+    company: "Ninja Van",
+    role: "Software Engineer 2",
+    location: "Hyderabad, India",
+    start: "Mar 2024",
+    end: "Nov 2026",
     highlights: [
-      "Implemented the Promise Engine using Spring Boot and Redis, enabling precise delivery predictions and achieving a 2× reduction in API response time.",
-      "Architected an asynchronous system using RabbitMQ to decouple microservices, preventing 500+ daily failures, and built ReactJS dashboards to streamline logistics configurations.",
-      "Designed Grafana monitoring dashboards and alerting systems to track inventory SLA mismatches, while maintaining internal tools for warehouse operations.",
-      "Enhanced the logistics Android application by integrating bulk image upload features using Retrofit, significantly accelerating the quality check process for warehouse teams."
+      "Played a key role in moving the webhook platform from a Java monolith to Go microservices with Kafka, helping scale it 100× to a peak of about 100 million webhooks a day.",
+      "Designed a retry framework with exponential backoff (up to 10 retries), reaching 99.9% delivery reliability for business-critical webhooks.",
+      "Cut average webhook latency by 50% under high load using Kafka pre- and post-processing pipelines.",
+      "Built core modules of the External Platform Integration service, helping onboard 15+ enterprise shippers, including TikTok, Lazada and Shopee, and contributing to a 10% rise in B2B order volume.",
+      "Helped shape the design of the Webhook History service, which provides daily SLA reports and alerts and cut manual debugging time by 70%."
+    ]
+  },
+  {
+    company: "Urban Ladder (Reliance Retail)",
+    role: "Software Development Engineer I",
+    location: "Bangalore, India",
+    start: "Jul 2022",
+    end: "Mar 2024",
+    highlights: [
+      "Spearheaded performance improvements to the Promise Engine, which predicts delivery dates, using Spring Boot and Redis, halving API response time.",
+      "Designed an asynchronous system with RabbitMQ to decouple microservices, preventing 500+ failures a day.",
+      "Created Grafana dashboards and alerts to catch inventory SLA mismatches.",
+      "Built ReactJS dashboards that simplified logistics configuration.",
+      "Added bulk image upload to the logistics Android app, speeding up warehouse quality checks."
+    ]
+  },
+  {
+    company: "Urban Ladder (Reliance Retail)",
+    role: "Software Development Intern",
+    location: "Bangalore, India",
+    start: "Dec 2021",
+    end: "Jun 2022",
+    highlights: [
+      "Cut API latency by 99%, from 45s to 0.45s, by fixing N+1 queries with eager loading.",
+      "Added auto-reconnection to Ruby on Rails background workers, eliminating job failures caused by Beanstalkd connection drops."
     ]
   }
 ];

@@ -22,7 +22,7 @@ export function Resume() {
                   {profile.name}
                 </h3>
                 <p className="mt-2 text-sm text-white/90">
-                  Full-Stack Engineer • Java / Go • Microservices
+                  Senior Software Engineer • Java / Go • Distributed Systems
                 </p>
                 <p className="mt-2 text-sm/10 text-white/60">
                   Last updated: Jan 2026

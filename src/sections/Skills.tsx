@@ -9,7 +9,7 @@ export function Skills() {
       <Container>
         <SectionHeader
           title="Skills"
-          subtitle="A toolbox optimized for distributed event-driven systems and pragmatic full-stack delivery."
+          subtitle="A toolbox optimized for distributed, event-driven backend systems."
         />
         <div className="grid gap-4 md:grid-cols-2">
           {skillCategories.map((cat) => (

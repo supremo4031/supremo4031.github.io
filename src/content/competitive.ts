@@ -22,11 +22,11 @@ export const competitiveProfiles: CompetitiveProfile[] = [
     rankLabel: "640+ Problems"
   },
   {
-    platform: "Codechef",
+    platform: "CodeChef",
     handle: "supremo_30",
     url: "https://www.codechef.com/users/supremo_30",
-    maxRating: undefined,
-    rankLabel: "4 Star"
+    maxRating: 1945,
+    rankLabel: "4 Star · Global rank 64 of 19k+ (Sept Challenge 2020)"
   }
 ];
 

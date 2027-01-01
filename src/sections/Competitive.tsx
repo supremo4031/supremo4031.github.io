@@ -9,7 +9,7 @@ export function Competitive() {
       <Container>
         <SectionHeader
           title="Competitive Programming"
-          subtitle="Profiles and max ratings across platforms."
+          subtitle="Profiles and max ratings across platforms. HackWithInfy 2021 finalist (top 100)."
         />
         <div className="grid gap-4 md:grid-cols-3">
           {competitiveProfiles.map((p) => (

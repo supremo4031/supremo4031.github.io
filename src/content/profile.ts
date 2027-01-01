@@ -15,13 +15,13 @@ export type Profile = {
 
 export const profile: Profile = {
   name: "Arpan Layek",
-  headline: "Full Stack Developer",
-  tagline: "I build reliable APIs and ship clean, modern web experiences.",
-  location: "Bankura, West Bengal, India",
+  headline: "Senior Software Engineer | Backend & Distributed Systems",
+  tagline: "I work on orders, pricing, billing and webhooks at Ninja Van, mainly in Java, Go and Kafka.",
+  location: "Hyderabad, India",
   avatarUrl: "/profile_image_new.jpg",
   aboutParagraphs: [
-    "Backend-heavy Software Engineer with 4+ years of experience across the logistics and e-commerce sectors. I thrive at the intersection of system design and product delivery, whether it’s reducing API latency by 50% through Kafka pipelines or leading backend teams to improve code quality and velocity.",
-    "I am passionate about designing robust APIs, improving system observability, and shipping pragmatic solutions that scale.",
+    "I'm a Senior Software Engineer at Ninja Van, where I build backend systems that stay fast and reliable at scale. I work mainly with Java, Go and Kafka, and I played a key role in the team that moved our webhook platform from a Java monolith to Go microservices, which now handle about 100 million webhooks a day at peak.",
+    "I like taking a messy problem, finding the real cause, and shipping a simple solution that lasts.",
   ],
   highlights: ["Microservices", "Distributed Systems", "Event-driven Architecture", "API design & performance", "Data Structures & Algorithms"],
   socials: [
