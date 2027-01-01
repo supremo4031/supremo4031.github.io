@@ -37,6 +37,6 @@ export const profile: Profile = {
     { label: "GitHub", href: "https://github.com/supremo4031" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/arpan-layek-155003192/" }
   ],
-  resumePath: "https://drive.google.com/file/d/1XaHQsJ658Qgj6EShNZ0vIlQcNpoz_K8L/view?usp=sharing"
+  resumePath: "https://drive.google.com/file/d/12XOgavZgApZGJEd1cHdUXdCelfNd_qLm/view?usp=sharing"
 };
 
