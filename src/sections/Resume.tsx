@@ -25,7 +25,7 @@ export function Resume() {
                   Senior Software Engineer • Java / Go • Distributed Systems
                 </p>
                 <p className="mt-2 text-sm/10 text-white/60">
-                  Last updated: Jan 2026
+                  Last updated: Jan 2027
                 </p>
             </a>
           </div>
